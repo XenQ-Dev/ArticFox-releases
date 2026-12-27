@@ -1,11 +1,11 @@
 {
     "product":  "ArticFox",
-    "version":  "2026.12.28.1",
+    "version":  "2026.12.28.2",
     "released":  "2026-12-27",
     "setup":  {
-                  "url":  "https://github.com/XenQ-Dev/articfox-releases/releases/download/v2026.12.28.1/ArcticFoxSetup.exe",
-                  "sha256":  "51d00e73ec7b68c831b6073f6a992888902828d2808b40b561bab9b014c56819",
-                  "size":  526661674
+                  "url":  "https://github.com/XenQ-Dev/articfox-releases/releases/download/v2026.12.28.2/ArcticFoxSetup.exe",
+                  "sha256":  "b24f496a5b52e5c04588b47f90f46f16b8a46251a2ac5527d12ac6abccc9c015",
+                  "size":  526664030
               },
-    "notes":  "Update check: ArticFox now tells you when a newer setup is available. Download it from this page and run ArcticFoxSetup.exe as administrator."
+    "notes":  "Update check: the card now stays at the bottom edge while it checks, and Later hides it only until the next start, so the offer returns until you install the new version."
 }
