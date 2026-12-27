@@ -1,20 +1,96 @@
 # ArticFox
 
-**A quiet, good-looking browser for Windows.** ArticFox is built on Firefox and wrapped in a dark, glassy New Tab page with live wallpapers, a pixel-art toolbar, and a few useful tools built in.
+**A calm, good-looking browser for Windows.** ArticFox is built on Firefox and adds a living New Tab page, a pixel-art toolbar, and a set of useful tools that run right inside the browser, without an account and without uploading your files.
 
 <p align="center">
   <img src="docs/screenshots/new-tab-butterfly.png" alt="ArticFox New Tab with the Butterfly theme" width="92%">
 </p>
 
-## Highlights
+## Contents
 
-- **Live New Tab themes.** Butterfly, Koi, Jellyfish, Dragonfly, Frog, Crane, Crab, Sakura, and Lunaria, a full video background.
-- **Handyverse toolbox.** Over 550 small tools for images, PDFs, data, text, and more. Files are processed in the browser and are never uploaded.
-- **Exam Planner.** A calendar for exams, with an optional countdown on screen.
-- **Focus Mode.** Daily time limits for the sites that pull you away, with a small grove that grows as you keep your goals.
-- **Reader view** with read-aloud and a reading list.
-- **Built-in screen recorder** (Blink).
-- **Startup animation** when the browser opens.
+- [Special features](#special-features)
+- [Gallery](#gallery)
+- [Install](#install)
+- [Updates](#updates)
+- [Privacy](#privacy)
+- [About](#about)
+
+## Special features
+
+### 1. A New Tab that lives
+
+The New Tab page is a full scene, not a blank page. Each theme fills the background with a flock of pixel-art creatures or a video, and they keep moving while you work. Switch themes from the bar at the top of the page.
+
+| Theme | What you see |
+|---|---|
+| **Butterfly** | Blue pixel figures drifting across a dark grid. |
+| **Koi** | Orange and white pixel figures moving across the page. |
+| **Jellyfish** | Violet pixel figures drifting slowly. |
+| **Dragonfly** | Green pixel figures darting across the screen. |
+| **Frog** | Green pixel figures hopping between clusters. |
+| **Crane** | White pixel figures gliding across the screen. |
+| **Crab** | Orange pixel figures moving along the page. |
+| **Sakura** | Pink blossom clusters drifting down the page. |
+| **Lunaria** | A looping video background behind the page. |
+
+Every creature is drawn from small pixel cells rather than images, so the scene stays sharp at any window size.
+
+**Tweaks** (top right) opens a panel for the look of the page, including an edge slider for the glass panels.
+
+### 2. A search box that listens
+
+Press the **microphone** in the New Tab search box and speak. Your words appear in the search field. Speech recognition runs on your computer through a local Whisper speech model, so the audio is not sent to a server. You can pick which microphone to use from the dropdown next to it.
+
+### 3. Handyverse: 550+ tools that never upload
+
+Handyverse is a toolbox inside the browser with more than 550 tools in 12 categories: images, PDFs, data, developer tools, text, design, files, utilities, business, social, security, and media.
+
+- **Drop a file** on the page, or paste one with Ctrl+V. Handyverse works out what it is and shows the tools that fit it.
+- **Search** with Ctrl+K to find a tool by name.
+- **Recent files** and **Favorites** keep the tools you use close at hand.
+- The page shows a **"Nothing leaves this device"** badge while you work. Files are read on your computer and are never uploaded.
+
+Examples: compress an image and see the new size before you save it, format and sort JSON, preview a CSV and convert it to JSON, or count words and reading time as you type.
+
+### 4. Focus Mode: time limits with a grove
+
+Focus Mode helps you stop drifting into the sites that pull you away.
+
+1. Choose **60, 90, or 120 minutes** (or a custom length) and start a focus session.
+2. ArticFox counts the time you spend on the sites you set, and stops you when the limit is reached.
+3. Each goal you reach helps a small plant in your **Grove** grow. A seedling becomes a tree as you keep your goals.
+
+The minimum session is one hour, and longer sessions go up in 30-minute steps. The Grove shows your progress, so the reward is something you can see.
+
+### 5. Exam Planner: countdowns on screen
+
+Pick a day on the calendar, add an exam with its date and time, and ArticFox counts down to it. Turn on **Show the countdown on screen** to keep the time left visible while you study. Upcoming exams are listed with the time until each one starts.
+
+### 6. Reader view, read aloud, and a session timer
+
+The reading tools live in one panel:
+
+- **Reader view** strips a page down to the article, so you can read it without the clutter.
+- **Read aloud** reads the page to you, with a **voice speed** slider.
+- **Warm light** and **Dim** sliders soften the screen for late-night reading.
+- A **session timer** shows how long you have been reading, today and in this session.
+- **Books to read** keeps a list of pages you are working through. **Save my place** remembers where you stopped, and the list shows how far you have read.
+
+### 7. A pixel-art toolbar
+
+The rail on the left is a pixel-art toolbar. Hover over a tool and it lifts and moves, and a name tag appears. Click it and it reacts. Some tools fan out around a launcher in an orbit, so the rail stays tidy while every tool is still one click away.
+
+### 8. Built-in screen recorder (Blink)
+
+ArticFox ships with **Blink**, a screen recorder with a built-in video editor. Blink runs as its own window and can close to the system tray, so it stays out of the way until you need it.
+
+### 9. A startup film
+
+When ArticFox opens, a short animated film plays while the browser loads. It plays once per computer restart by default, so it does not slow down every time you open a new window.
+
+### 10. Updates you control
+
+ArticFox checks for a newer version each time it starts. It never downloads or installs anything on its own. Read more in [Updates](#updates).
 
 ## Gallery
 
@@ -49,13 +125,21 @@ Get-FileHash .\ArcticFoxSetup.exe -Algorithm SHA256
 
 ## Updates
 
-ArticFox checks for a newer version each time it starts. When one is available, a small card appears at the bottom of the window with **Download** (opens this page) and **Later** (hides the offer for that version). Nothing is downloaded or installed without you.
+Each time ArticFox starts, a small card at the bottom of the window says **"Checking for updates..."**, then reports the result:
+
+- **Up to date:** the card says so and fades away.
+- **A newer version exists:** the card stays, with **Download** (opens the Releases page) and **Later**.
+
+**Later** hides the card until you restart ArticFox. The offer comes back the next time you start the browser, until you install the new version. Nothing is downloaded or installed without you.
 
 The current version is listed in [`update.json`](update.json), which the browser reads.
 
 ## Privacy
 
-ArticFox does not upload your files. The update check reads one small public file from this repository and nothing else.
+- **No account** is needed to use ArticFox.
+- **Your files stay on your computer.** Handyverse reads them locally and does not upload them.
+- **Speech recognition is local.** The microphone feature uses an on-device Whisper model.
+- **The update check** reads one small public file from this repository, and nothing else.
 
 ## About
 
