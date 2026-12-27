@@ -1,11 +1,11 @@
 {
-  "product": "ArticFox",
-  "version": "2026.12.27.1",
-  "released": "2026-12-27",
-  "setup": {
-    "url": "https://github.com/XenQ-Dev/articfox-releases/releases/download/v2026.12.27.1/ArcticFoxSetup.exe",
-    "sha256": "48317c491d0ccab9940c1ae353ca5e22e9383fc0e68cfd6d29dc4c998908ef34",
-    "size": 526660017
-  },
-  "notes": "First public build. Run ArcticFoxSetup.exe as administrator to install."
+    "product":  "ArticFox",
+    "version":  "2026.12.28.1",
+    "released":  "2026-12-27",
+    "setup":  {
+                  "url":  "https://github.com/XenQ-Dev/articfox-releases/releases/download/v2026.12.28.1/ArcticFoxSetup.exe",
+                  "sha256":  "51d00e73ec7b68c831b6073f6a992888902828d2808b40b561bab9b014c56819",
+                  "size":  526661674
+              },
+    "notes":  "Update check: ArticFox now tells you when a newer setup is available. Download it from this page and run ArcticFoxSetup.exe as administrator."
 }
