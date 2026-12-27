@@ -1,15 +1,10 @@
 # ArticFox
 
-**A calm, good-looking browser for Windows.** ArticFox is built on Firefox and adds a living New Tab page, a pixel-art toolbar, and a set of useful tools that run right inside the browser, without an account and without uploading your files.
-
-<p align="center">
-  <img src="docs/screenshots/new-tab-butterfly.png" alt="ArticFox New Tab with the Butterfly theme" width="92%">
-</p>
+**A calm, good-looking browser for Windows.** ArticFox is built on Firefox and adds a living New Tab page, a pixel-art toolbar, and a set of useful tools that run inside the browser, without an account and without uploading your files.
 
 ## Contents
 
 - [Special features](#special-features)
-- [Gallery](#gallery)
 - [Install](#install)
 - [Updates](#updates)
 - [Privacy](#privacy)
@@ -19,27 +14,39 @@
 
 ### 1. A New Tab that lives
 
-The New Tab page is a full scene, not a blank page. Each theme fills the background with a flock of pixel-art creatures or a video, and they keep moving while you work. Switch themes from the bar at the top of the page.
+The New Tab page is a full scene, not a blank page. Each theme fills the background with pixel-art figures or a video, and they keep moving while you work. Switch themes from the bar at the top of the page.
 
-| Theme | What you see |
-|---|---|
-| **Butterfly** | Blue pixel figures drifting across a dark grid. |
-| **Koi** | Orange and white pixel figures moving across the page. |
-| **Jellyfish** | Violet pixel figures drifting slowly. |
-| **Dragonfly** | Green pixel figures darting across the screen. |
-| **Frog** | Green pixel figures hopping between clusters. |
-| **Crane** | White pixel figures gliding across the screen. |
-| **Crab** | Orange pixel figures moving along the page. |
-| **Sakura** | Pink blossom clusters drifting down the page. |
-| **Lunaria** | A looping video background behind the page. |
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/screenshots/new-tab-butterfly.png" width="100%" alt="Butterfly theme"><br><b>Butterfly</b>: blue pixel figures drifting across a dark grid.</td>
+<td align="center" width="50%"><img src="docs/screenshots/theme-koi.png" width="100%" alt="Koi theme"><br><b>Koi</b>: orange and white pixel figures moving across the page.</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/theme-jellyfish.png" width="100%" alt="Jellyfish theme"><br><b>Jellyfish</b>: violet pixel figures drifting slowly.</td>
+<td align="center"><img src="docs/screenshots/theme-dragonfly.png" width="100%" alt="Dragonfly theme"><br><b>Dragonfly</b>: green pixel figures darting across the screen.</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/theme-frog.png" width="100%" alt="Frog theme"><br><b>Frog</b>: green pixel figures hopping between clusters.</td>
+<td align="center"><img src="docs/screenshots/theme-crane.png" width="100%" alt="Crane theme"><br><b>Crane</b>: white pixel figures gliding across the screen.</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/theme-crab.png" width="100%" alt="Crab theme"><br><b>Crab</b>: orange pixel figures moving along the page.</td>
+<td align="center"><img src="docs/screenshots/theme-sakura.png" width="100%" alt="Sakura theme"><br><b>Sakura</b>: pink blossom clusters drifting down the page.</td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/screenshots/theme-lunaria.png" width="60%" alt="Lunaria theme"><br><b>Lunaria</b>: a looping video background behind the page.</td>
+</tr>
+</table>
 
-Every creature is drawn from small pixel cells rather than images, so the scene stays sharp at any window size.
+Every figure is drawn from small pixel cells rather than images, so the scene stays sharp at any window size.
 
 **Tweaks** (top right) opens a panel for the look of the page, including an edge slider for the glass panels.
 
 ### 2. A search box that listens
 
-Press the **microphone** in the New Tab search box and speak. Your words appear in the search field. Speech recognition runs on your computer through a local Whisper speech model, so the audio is not sent to a server. You can pick which microphone to use from the dropdown next to it.
+Press the **microphone** in the New Tab search box and speak. Your words appear in the search field. Speech recognition runs on your computer through a local Whisper speech model, so the audio is not sent to a server. Pick the microphone you want from the dropdown next to the search box.
+
+<p align="center"><img src="docs/screenshots/speech-search.png" width="80%" alt="Search box with the microphone dropdown"></p>
 
 ### 3. Handyverse: 550+ tools that never upload
 
@@ -52,6 +59,8 @@ Handyverse is a toolbox inside the browser with more than 550 tools in 12 catego
 
 Examples: compress an image and see the new size before you save it, format and sort JSON, preview a CSV and convert it to JSON, or count words and reading time as you type.
 
+<p align="center"><img src="docs/screenshots/handyverse-toolbox.png" width="92%" alt="Handyverse toolbox"></p>
+
 ### 4. Focus Mode: time limits with a grove
 
 Focus Mode helps you stop drifting into the sites that pull you away.
@@ -62,9 +71,13 @@ Focus Mode helps you stop drifting into the sites that pull you away.
 
 The minimum session is one hour, and longer sessions go up in 30-minute steps. The Grove shows your progress, so the reward is something you can see.
 
+<p align="center"><img src="docs/screenshots/focus-mode.png" width="92%" alt="Focus Mode page with the Grove"></p>
+
 ### 5. Exam Planner: countdowns on screen
 
 Pick a day on the calendar, add an exam with its date and time, and ArticFox counts down to it. Turn on **Show the countdown on screen** to keep the time left visible while you study. Upcoming exams are listed with the time until each one starts.
+
+<p align="center"><img src="docs/screenshots/exam-planner.png" width="92%" alt="Exam Planner calendar and upcoming exams"></p>
 
 ### 6. Reader view, read aloud, and a session timer
 
@@ -75,6 +88,8 @@ The reading tools live in one panel:
 - **Warm light** and **Dim** sliders soften the screen for late-night reading.
 - A **session timer** shows how long you have been reading, today and in this session.
 - **Books to read** keeps a list of pages you are working through. **Save my place** remembers where you stopped, and the list shows how far you have read.
+
+<p align="center"><img src="docs/screenshots/reader-panel.png" width="80%" alt="Reading panel with reader view, read aloud, sliders and a session timer"></p>
 
 ### 7. A pixel-art toolbar
 
@@ -91,23 +106,6 @@ When ArticFox opens, a short animated film plays while the browser loads. It pla
 ### 10. Updates you control
 
 ArticFox checks for a newer version each time it starts. It never downloads or installs anything on its own. Read more in [Updates](#updates).
-
-## Gallery
-
-| | |
-|---|---|
-| ![Koi theme](docs/screenshots/theme-koi.png) | ![Jellyfish theme](docs/screenshots/theme-jellyfish.png) |
-| **Koi** | **Jellyfish** |
-| ![Dragonfly theme](docs/screenshots/theme-dragonfly.png) | ![Frog theme](docs/screenshots/theme-frog.png) |
-| **Dragonfly** | **Frog** |
-| ![Crane theme](docs/screenshots/theme-crane.png) | ![Crab theme](docs/screenshots/theme-crab.png) |
-| **Crane** | **Crab** |
-| ![Sakura theme](docs/screenshots/theme-sakura.png) | ![Lunaria theme](docs/screenshots/theme-lunaria.png) |
-| **Sakura** | **Lunaria** (video background) |
-| ![Handyverse toolbox](docs/screenshots/handyverse-toolbox.png) | ![Exam Planner](docs/screenshots/exam-planner.png) |
-| **Handyverse toolbox** | **Exam Planner** |
-| ![Focus Mode](docs/screenshots/focus-mode.png) | |
-| **Focus Mode** | |
 
 ## Install
 
