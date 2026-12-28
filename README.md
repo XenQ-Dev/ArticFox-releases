@@ -16,31 +16,60 @@
 
 The New Tab page is a full scene, not a blank page. Each theme fills the background with pixel-art figures or a video, and they keep moving while you work. Switch themes from the bar at the top of the page.
 
+#### Themes
+
+Each preview loops here. The full clip is linked under it.
+
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/screenshots/new-tab-butterfly.png" width="100%" alt="Butterfly theme"><br><b>Butterfly</b>: blue pixel figures drifting across a dark grid.</td>
-<td align="center" width="50%"><img src="docs/screenshots/theme-koi.png" width="100%" alt="Koi theme"><br><b>Koi</b>: orange and white pixel figures moving across the page.</td>
+<td align="center" width="50%"><img src="docs/previews/theme-butterfly.gif" width="100%" alt="theme-butterfly preview"><br><b>Butterfly</b>: blue pixel figures drifting across a dark grid.<br><sub><a href="docs/videos/theme-butterfly.mp4">Full clip (MP4)</a></sub></td>
+<td align="center" width="50%"><img src="docs/previews/theme-koi.gif" width="100%" alt="theme-koi preview"><br><b>Koi</b>: orange and white pixel figures moving across the page.<br><sub><a href="docs/videos/theme-koi.mp4">Full clip (MP4)</a></sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/theme-jellyfish.png" width="100%" alt="Jellyfish theme"><br><b>Jellyfish</b>: violet pixel figures drifting slowly.</td>
-<td align="center"><img src="docs/screenshots/theme-dragonfly.png" width="100%" alt="Dragonfly theme"><br><b>Dragonfly</b>: green pixel figures darting across the screen.</td>
+<td align="center"><img src="docs/previews/theme-jellyfish.gif" width="100%" alt="theme-jellyfish preview"><br><b>Jellyfish</b>: violet pixel figures drifting slowly.<br><sub><a href="docs/videos/theme-jellyfish.mp4">Full clip (MP4)</a></sub></td>
+<td align="center"><img src="docs/previews/theme-dragonfly.gif" width="100%" alt="theme-dragonfly preview"><br><b>Dragonfly</b>: green pixel figures darting across the screen.<br><sub><a href="docs/videos/theme-dragonfly.mp4">Full clip (MP4)</a></sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/theme-frog.png" width="100%" alt="Frog theme"><br><b>Frog</b>: green pixel figures hopping between clusters.</td>
-<td align="center"><img src="docs/screenshots/theme-crane.png" width="100%" alt="Crane theme"><br><b>Crane</b>: white pixel figures gliding across the screen.</td>
+<td align="center"><img src="docs/previews/theme-frog.gif" width="100%" alt="theme-frog preview"><br><b>Frog</b>: green pixel figures hopping between clusters.<br><sub><a href="docs/videos/theme-frog.mp4">Full clip (MP4)</a></sub></td>
+<td align="center"><img src="docs/previews/theme-crane.gif" width="100%" alt="theme-crane preview"><br><b>Crane</b>: white pixel figures gliding across the screen.<br><sub><a href="docs/videos/theme-crane.mp4">Full clip (MP4)</a></sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screenshots/theme-crab.png" width="100%" alt="Crab theme"><br><b>Crab</b>: orange pixel figures moving along the page.</td>
-<td align="center"><img src="docs/screenshots/theme-sakura.png" width="100%" alt="Sakura theme"><br><b>Sakura</b>: pink blossom clusters drifting down the page.</td>
+<td align="center"><img src="docs/previews/theme-crab.gif" width="100%" alt="theme-crab preview"><br><b>Crab</b>: orange pixel figures moving along the page.<br><sub><a href="docs/videos/theme-crab.mp4">Full clip (MP4)</a></sub></td>
+<td align="center"><img src="docs/previews/theme-sakura.gif" width="100%" alt="theme-sakura preview"><br><b>Sakura</b>: pink blossom clusters drifting down the page.<br><sub><a href="docs/videos/theme-sakura.mp4">Full clip (MP4)</a></sub></td>
 </tr>
 <tr>
-<td align="center" colspan="2"><img src="docs/screenshots/theme-lunaria.png" width="60%" alt="Lunaria theme"><br><b>Lunaria</b>: a looping video background behind the page.</td>
+<td align="center" colspan="2"><img src="docs/previews/theme-lunaria.gif" width="60%" alt="theme-lunaria preview"><br><b>Lunaria</b>: a looping video background behind the page.<br><sub><a href="docs/videos/theme-lunaria.mp4">Full clip (MP4)</a></sub></td>
 </tr>
 </table>
 
 Every figure is drawn from small pixel cells rather than images, so the scene stays sharp at any window size.
 
 **Tweaks** (top right) opens a panel for the look of the page, including an edge slider for the glass panels.
+
+#### Seasonal text box
+
+The search box can carry a seasonal scene. In the **Text box** group of the Customize panel, pick a season: **Automatic**, **Winter**, **Spring**, **Summer**, **Monsoon**, or **Autumn**. Then use the controls in the same group:
+
+- **How much falls** sets how much falls, from 0 to 2.
+- **Show tips** turns on the hints under the box.
+- **Play something** starts a short game in the box, and **Start over** clears it.
+- In autumn, **Change his clothes** opens a wardrobe for the scarecrow.
+
+Changes reach the open New Tab pages within about a second. While a season is on, the greeting and the profile picture are a little smaller, so they stay clear of the top bar.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="docs/previews/season-winter.gif" width="100%" alt="season-winter preview"><br><b>Winter</b>: snow falls on the box. Drag along the snow to roll a snowball; two make a snowman and three a taller one.<br><sub><a href="docs/videos/season-winter.mp4">Full clip (MP4)</a></sub></td>
+<td align="center" width="50%"><img src="docs/previews/season-spring.gif" width="100%" alt="season-spring preview"><br><b>Spring</b>: a blossom branch hangs over the box. Pull the branch back and let go, or swirl the cursor in circles to whip up the petals.<br><sub><a href="docs/videos/season-spring.mp4">Full clip (MP4)</a></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/previews/season-summer.gif" width="100%" alt="season-summer preview"><br><b>Summer</b>: build a sand castle on the box, one storey at a time, and watch out for the crab.<br><sub><a href="docs/videos/season-summer.mp4">Full clip (MP4)</a></sub></td>
+<td align="center"><img src="docs/previews/season-monsoon.gif" width="100%" alt="season-monsoon preview"><br><b>Monsoon</b>: rain falls and a small boat rides the water. Each passenger lowers the boat further.<br><sub><a href="docs/videos/season-monsoon.mp4">Full clip (MP4)</a></sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/previews/season-autumn.gif" width="60%" alt="season-autumn preview"><br><b>Autumn</b>: leaves fall and a scarecrow waits on the box. Click him, pat him, or pull his hat off, and change his clothes from the wardrobe.<br><sub><a href="docs/videos/season-autumn.mp4">Full clip (MP4)</a></sub></td>
+</tr>
+</table>
 
 ### 2. A search box that listens
 
@@ -91,9 +120,22 @@ The reading tools live in one panel:
 
 <p align="center"><img src="docs/screenshots/reader-panel.png" width="80%" alt="Reading panel with reader view, read aloud, sliders and a session timer"></p>
 
-### 7. A pixel-art toolbar
+### 7. A pixel-art toolbar and sidebar
 
 The rail on the left is a pixel-art toolbar. Hover over a tool and it lifts and moves, and a name tag appears. Click it and it reacts. Some tools fan out around a launcher in an orbit, so the rail stays tidy while every tool is still one click away.
+
+Clicking a tool opens its panel in the sidebar. The **Customize** panel has a redesigned layout:
+
+- Season choices are shown as chips in a grid, so you can see the options at a glance.
+- **Save changes** sits at the bottom of the panel, with a status line that says how many open New Tab pages were updated.
+- A search box at the top finds a setting as you type and scrolls to it.
+- **Escape** closes the sidebar.
+
+<table>
+<tr>
+<td align="center" colspan="2"><img src="docs/previews/sidebar-rail.gif" width="60%" alt="sidebar-rail preview"><br><b>The rail</b>: the Social tool is highlighted, with the winter season on.<br><sub><a href="docs/videos/sidebar-rail.mp4">Full clip (MP4)</a></sub></td>
+</tr>
+</table>
 
 ### 8. Built-in screen recorder (Blink)
 
@@ -103,7 +145,17 @@ ArticFox ships with **Blink**, a screen recorder with a built-in video editor. B
 
 When ArticFox opens, a short animated film plays while the browser loads. It plays once per computer restart by default, so it does not slow down every time you open a new window.
 
-### 10. Updates you control
+### 10. Private space
+
+A private window opens to its own New Tab page. It shows an animated fox made of small dots, under the words "No tracks in the snow."
+
+<table>
+<tr>
+<td align="center"><img src="docs/previews/private-space-fox.gif" width="100%" alt="private-space-fox preview"><br><b>Private space</b>: the fox animation on the private New Tab page.<br><sub><a href="docs/videos/private-space-fox.mp4">Full clip (MP4)</a></sub></td>
+</tr>
+</table>
+
+### 11. Updates you control
 
 ArticFox checks for a newer version each time it starts. It never downloads or installs anything on its own. Read more in [Updates](#updates).
 
