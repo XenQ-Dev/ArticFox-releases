@@ -57,7 +57,7 @@ The search box can carry a seasonal scene. In the **Text box** group of the Cust
 - **Play something** starts a short game in the box, and **Start over** clears it.
 - In autumn, **Change his clothes** opens a wardrobe for the scarecrow.
 
-Changes reach the open New Tab pages within about a second. While a season is on, the greeting and the profile picture are a little smaller, so they stay clear of the top bar.
+Changes reach the open New Tab pages within about a second. While a season is on, the search box moves down so the scene has room above it. The greeting and the profile picture stay where they are.
 
 <table>
 <tr>
@@ -132,6 +132,8 @@ Clicking a tool opens its panel in the sidebar. The **Customize** panel has a re
 - **Save changes** sits at the bottom of the panel, with a status line that says how many open New Tab pages were updated.
 - A search box at the top finds a setting as you type and scrolls to it.
 - **Escape** closes the sidebar.
+- **Profile** sets the name in the greeting (the first word is used) and the photo in the circle on the New Tab page. Drop a picture onto the circle or choose one, then drag it, zoom, rotate and straighten it. **Edit photo** opens a saved photo again, so you can crop it again.
+- Three sidebar options (expand on hover, hide tabs and sidebar, and open tools from sidebar) are locked by Capri, so they show as disabled.
 
 <table>
 <tr>
