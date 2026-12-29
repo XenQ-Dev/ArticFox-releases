@@ -1,6 +1,8 @@
 # ArticFox
 
-**A calm, good-looking browser for Windows.** ArticFox is built on Firefox and adds a living New Tab page, a pixel-art toolbar, and a set of useful tools that run inside the browser, without an account and without uploading your files.
+**The browser that comes with everything already in it.**
+
+ArticFox is a Firefox-based browser for Windows that puts your whole routine in one window. Notes, music, chats, AI assistants and even games sit in a built-in sidebar, one click from any page. Every new tab opens onto a living, animated scene, and the whole interface is wrapped in hand-styled pixel art.
 
 ## Contents
 
