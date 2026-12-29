@@ -27,7 +27,7 @@ ArticFox can save a video you are watching. Downloads now have a full panel in t
 
 Downloads are saved to `Downloads\ArticFox`. The download engine is updated to a newer build, which handles recent changes to YouTube and other sites.
 
-<p align="center"><img src="docs/screenshots/download-panel.png" width="60%" alt="Downloads panel with a live progress bar, pause, play and cancel buttons"></p>
+<p align="center"><img src="docs/screenshots/download-panel.png" width="420" alt="Downloads panel with a live progress bar, pause, play and cancel buttons"></p>
 
 ## Special features
 
@@ -151,12 +151,6 @@ Clicking a tool opens its panel in the sidebar. The **Customize** panel has a re
 - **Escape** closes the sidebar.
 - **Profile** sets the name in the greeting (the first word is used) and the photo in the circle on the New Tab page. Drop a picture onto the circle or choose one, then drag it, zoom, rotate and straighten it. **Edit photo** opens a saved photo again, so you can crop it again.
 - Three sidebar options (expand on hover, hide tabs and sidebar, and open tools from sidebar) are locked by Capri, so they show as disabled.
-
-<table>
-<tr>
-<td align="center" colspan="2"><img src="docs/previews/sidebar-rail.gif" width="60%" alt="sidebar-rail preview"><br><b>The rail</b>: the Social tool is highlighted, with the winter season on.<br><sub><a href="docs/videos/sidebar-rail.mp4">Full clip (MP4)</a></sub></td>
-</tr>
-</table>
 
 ### 8. Built-in screen recorder (Blink)
 
