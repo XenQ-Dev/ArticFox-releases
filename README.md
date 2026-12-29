@@ -6,11 +6,28 @@ ArticFox is a Firefox-based browser for Windows that puts your whole routine in 
 
 ## Contents
 
+- [What's new](#whats-new)
 - [Special features](#special-features)
 - [Install](#install)
 - [Updates](#updates)
 - [Privacy](#privacy)
 - [About](#about)
+
+## What's new
+
+### Video downloads you can pause
+
+ArticFox can save a video you are watching. Downloads now have a full panel in the bottom-right corner of the browser:
+
+- **Live progress bar** with the percentage beside it, plus the speed and time left. A download whose size is not known yet shows a sweeping highlight until the size arrives.
+- **Pause** stops a download and keeps what is already saved. **Resume** picks it up from the same point.
+- **Cancel** removes the download and its partial file. It asks you to click twice, so a stray click does not lose a download.
+- **Play** opens a finished video. **Open folder** shows it in Explorer.
+- **Remove** clears a finished, failed or cancelled download from the list.
+
+Downloads are saved to `Downloads\ArticFox`. The download engine is updated to a newer build, which handles recent changes to YouTube and other sites.
+
+<p align="center"><img src="docs/screenshots/download-panel.png" width="60%" alt="Downloads panel with a live progress bar, pause, play and cancel buttons"></p>
 
 ## Special features
 
