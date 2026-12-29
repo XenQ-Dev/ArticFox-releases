@@ -1,11 +1,11 @@
 {
     "product":  "ArticFox",
-    "version":  "2026.12.28.3",
-    "released":  "2026-12-28",
+    "version":  "2026.12.29.1",
+    "released":  "2026-12-29",
     "setup":  {
-                  "url":  "https://github.com/XenQ-Dev/articfox-releases/releases/download/v2026.12.28.3/ArcticFoxSetup.exe",
-                  "sha256":  "2d98877d911fac6cb592ae43948a13e3e3af39e6736e3605c49548614968b0f5",
-                  "size":  526971964
+                  "url":  "https://github.com/XenQ-Dev/articfox-releases/releases/download/v2026.12.29.1/ArcticFoxSetup.exe",
+                  "sha256":  "1478a0422dabcc1a14540caf3b56f134c5b4bce057062cb452c87a0bda685af6",
+                  "size":  527106741
               },
-    "notes":  "Seasonal text box on the New Tab (snow, rain, spring, summer, monsoon, autumn). Customize panel redesign: season chips, Save changes with a status line, find-as-you-type. Escape closes the sidebar. The greeting block is resized while the seasonal box is on."
+    "notes":  "Video downloads: pause, resume, cancel and play. Newer yt-dlp (2026.12.12) for YouTube and other sites, new progress bar, sharper resume button."
 }
